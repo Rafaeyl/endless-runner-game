@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE VIEWPORT SETTINGS -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the browser tab title here. -->
+    <title>Filipino Employee Zombie Outbreak Runner</title>
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the game description for search engines here. -->
+    <meta name="description" content="Survive the zombie apocalypse as a Filipino employee! Run through a wrecked city, jump over zombies, and see how long you can survive.">
+
+    <!-- OPEN GRAPH METADATA -->
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph title here. -->
+    <meta property="og:title" content="Filipino Employee Zombie Outbreak Runner">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph description here. -->
+    <meta property="og:description" content="Play as a Filipino employee surviving a zombie outbreak in a destroyed city. Jump over zombies and survive as long as possible!">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Replace this with your public game URL. -->
+    <meta property="og:url" content="https://example.com/filipino-zombie-runner">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Replace this with your public preview image URL. -->
+    <meta property="og:image" content="https://example.com/images/zombie-runner-preview.png">
+
+    <meta property="og:type" content="website">
+
+    <!-- LINK TO EXTERNAL CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GAME JAVASCRIPT -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- MAIN GAME CONTAINER -->
+    <main class="game-container">
+
+        <!-- GAME HEADER -->
+        <header class="game-header">
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the main displayed game title here. -->
+            <h1 id="gameTitle">
+                FILIPINO EMPLOYEE
+                <span>ZOMBIE OUTBREAK RUNNER</span>
+            </h1>
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the game description here. -->
+            <p id="gameDescription">
+                The zombie outbreak has reached the Philippines!
+                You are an ordinary Filipino employee trying to survive
+                in a city destroyed by the undead.
+
+                Run through wrecked buildings, abandoned cars, smoke,
+                and blood-covered streets. Avoid male and female zombies
+                and survive as long as possible!
+            </p>
+
+        </header>
+
+        <!-- SCOREBOARD -->
+        <section class="scoreboard" aria-label="Game scores">
+
+            <div class="score-box">
+                <span class="score-label">CURRENT SCORE</span>
+                <span id="scoreDisplay" aria-live="off">0</span>
+            </div>
+
+            <div class="score-box">
+                <span class="score-label">HIGH SCORE</span>
+                <span id="highScoreDisplay" aria-live="polite">0</span>
+            </div>
+
+        </section>
+
+        <!-- GAME AREA -->
+        <section class="game-area" aria-label="Game area">
+
+            <!-- HTML CANVAS: LOGICAL RESOLUTION 960 x 450 -->
+            <canvas
+                id="gameCanvas"
+                width="960"
+                height="450"
+                aria-label="Endless runner game. Jump over zombies to survive."
+                role="img">
+                Your browser does not support HTML5 Canvas.
+            </canvas>
+
+            <!-- GAME OVER / START OVERLAY -->
+            <div
+                id="gameOverlay"
+                class="game-overlay"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="overlayTitle"
+                aria-describedby="overlayMessage">
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over heading here. -->
+                <h2 id="overlayTitle">
+                    ZOMBIE OUTBREAK
+                </h2>
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over message here. -->
+                <p id="overlayMessage">
+                    The city is overrun by zombies!
+                    Are you ready to fight for survival?
+                </p>
+
+                <!-- START / RESTART BUTTON -->
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Start button text here. -->
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Restart button text here. -->
+                <button
+                    id="startButton"
+                    type="button"
+                    data-start-text="Start Game"
+                    data-restart-text="Restart Game">
+                    Start Game
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- GAME INSTRUCTIONS -->
+        <section class="instructions">
+
+            <h2>HOW TO PLAY</h2>
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the gameplay instructions here. -->
+            <p id="gameInstructions">
+                <strong>SPACE</strong> or
+                <strong>ARROW UP</strong> to jump.
+
+                You can also <strong>CLICK</strong> or
+                <strong>TAP</strong> the game screen to jump.
+
+                Avoid the zombies, keep running, and survive
+                as long as possible!
+            </p>
+
+        </section>
+
+        <!-- ASSET LOADING STATUS -->
+        <div
+            id="assetStatus"
+            class="asset-status"
+            role="status"
+            aria-live="polite">
+            Preparing the zombie apocalypse...
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="game-footer">
+            <p>
+                Filipino Employee Zombie Outbreak Runner
+                <span> | </span>
+                Survive the Outbreak!
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
